@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Create Account</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<h2 class="logo">PowerFit</h2>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#trainers">Trainers</a></li>
+<li><a href="reviews.html">Reviews</a></li>
+<li><a href="plans.html">Plans</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+<li class="mobile-auth"><a href="login.html">Login</a></li>
+<li class="mobile-auth"><a href="signup.html">Signup</a></li>
+</ul>
+
+<div class="hamburger">☰</div>
+
+</nav>
+
+
+<div class="container2">
+
+<div class="card">
+
+<h2>Create Account</h2>
+<p class="sub">Start your fitness journey today</p>
+
+<form id="signupForm">
+
+<input type="text" id="name" placeholder="Full Name" required>
+
+<input type="email" id="email" placeholder="Email Address" required>
+
+<input type="tel" id="phone" placeholder="Phone Number" required>
+
+<input type="number" id="age" placeholder="Age" required>
+
+<select required id="gender">
+<option value="">Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<select required id="goal">
+<option value="">Fitness Goal</option>
+<option>Weight Loss</option>
+<option>Muscle Gain</option>
+<option>General Fitness</option>
+<option>Strength Training</option>
+</select>
+
+<input type="password" id="password" placeholder="Password" required>
+
+<input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+
+<button type="submit">Create Account</button>
+
+</form>
+
+<p class="loginLink">
+Already have an account? 
+<a href="login.html">Login</a>
+</p>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+<script type="module" src="js/auth.js"></script>
+
+<p>designed by MerakiNexa</p>
+
+</body>
+</html>

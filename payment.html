@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/payment.css">
+
+</head>
+
+<body>
+
+<!-- MOBILE MENU BUTTON -->
+
+<div class="menuBtn" id="menuBtn">☰</div>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar" id="sidebar">
+
+<h2>Gym Panel</h2>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="goals.html">Goals</a>
+<a href="payment.html">Payments</a>
+<a href="setting.html">Settings</a>
+<button id="logoutBtn" class="logout-btn">Logout</button>
+</div>
+
+<div class="container">
+
+<h1>Gym Membership Plans</h1>
+
+<div class="plans">
+
+<div class="plan-card">
+
+<h2>Basic</h2>
+<p class="price">₹999 / month</p>
+
+<ul>
+<li>Gym Access</li>
+<li>Basic Equipment</li>
+<li>Locker</li>
+</ul>
+
+<button onclick="buyPlan('basic',999)">Buy Plan</button>
+
+</div>
+
+
+<div class="plan-card premium">
+
+<h2>Premium</h2>
+<p class="price">₹1999 / month</p>
+
+<ul>
+<li>Gym + Cardio</li>
+<li>Personal Trainer</li>
+<li>Diet Plan</li>
+</ul>
+
+<button onclick="buyPlan('premium',1999)">Buy Plan</button>
+
+</div>
+
+</div>
+
+
+<div class="payment-box" id="paymentBox">
+
+<h2>Complete Payment</h2>
+
+<img src="assests/logo.jpeg" class="qr">
+
+<p>UPI ID : gym@upi</p>
+<p>SCAN AND PAY , AFTER PAYMENT UPLOAD SCREENSHOT OF THE PAYMENT</p>
+
+<input type="file" id="screenshot">
+
+<button onclick="submitPayment()">Submit Payment</button>
+
+</div>
+
+</div>
+
+<script type="module" src="js/payment.js"></script>
+<p>designed by MerakiNexa</p>
+
+</body>
+</html>

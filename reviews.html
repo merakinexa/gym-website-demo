@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gym Reviews</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Poppins Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+
+
+<nav class="navbar">
+
+<h2 class="logo">PowerFit</h2>
+
+<ul class="nav-links">
+
+<li><a href="#">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#trainers">Trainers</a></li>
+<li><a href="reviews.html">Reviews</a></li>
+<li><a href="plans.html">Plans</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+<li class="mobile-auth"><a href="login.html">Login</a></li>
+<li class="mobile-auth"><a href="signup.html">Signup</a></li>
+</ul>
+
+<div class="hamburger">☰</div>
+
+</nav>
+
+</header>
+
+
+<section class="review-section">
+
+<h1 class="title">What Our Members Say</h1>
+
+<div class="review-container" id="reviewContainer">
+
+<!-- Review Card -->
+
+<div class="review-card">
+<h3>Rahul</h3>
+<p>Great gym with amazing trainers. Highly recommended!</p>
+<div class="stars">⭐⭐⭐⭐⭐</div>
+</div>
+
+<div class="review-card">
+<h3>Ananya</h3>
+<p>The environment is very motivating and clean.</p>
+<div class="stars">⭐⭐⭐⭐</div>
+</div>
+
+</div>
+
+
+<!-- Add Review -->
+
+<div class="add-review">
+
+<h2>Write a Review</h2>
+
+<input type="text" id="name" placeholder="Your Name">
+
+<textarea id="reviewText" placeholder="Your Review"></textarea>
+
+<select id="rating">
+<option value="5">⭐⭐⭐⭐⭐</option>
+<option value="4">⭐⭐⭐⭐</option>
+<option value="3">⭐⭐⭐</option>
+<option value="2">⭐⭐</option>
+<option value="1">⭐</option>
+</select>
+
+<button id="submitReview">Submit Review</button>
+
+</div>
+
+</section>
+
+<script src="reviews.js"></script>
+<p>designed by MerakiNexa</p>
+
+</body>
+</html>
